@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Wellbeing Check-in</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#top" class="logo">Wellbeing Check-in</a>
+      <div class="nav-links">
+        <a href="#checkin">Check-in</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#accessibility">Accessibility</a>
+        <a href="#reflection">Reflection</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="tag">UX Prototype · Professional Learning Evidence</p>
+      <h1>Privacy-first Student Wellbeing Check-in</h1>
+      <p class="hero-text">
+        A simple UX/UI prototype that helps students quickly reflect on their mood, receive supportive suggestions,
+        and understand how their personal information is protected.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#checkin">Try the check-in</a>
+        <a class="button secondary" href="#privacy">View privacy design</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section intro-grid" aria-labelledby="project-overview">
+      <div>
+        <p class="section-label">Project overview</p>
+        <h2 id="project-overview">Why this prototype was created</h2>
+        <p>
+          This project was created as professional learning evidence for a UX/UI design career pathway.
+          It demonstrates basic prototyping, ethical design thinking, privacy awareness and GitHub documentation.
+        </p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>UX/UI Design</h3>
+          <p>Simple layout, clear navigation and student-centred content.</p>
+        </article>
+        <article class="card">
+          <h3>Ethical Design</h3>
+          <p>Focus on privacy, consent, accessibility and responsible support.</p>
+        </article>
+        <article class="card">
+          <h3>Software Tools</h3>
+          <p>Organised as a GitHub project with documentation and project files.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section checkin" id="checkin" aria-labelledby="checkin-title">
+      <div class="section-heading">
+        <p class="section-label">Interactive prototype</p>
+        <h2 id="checkin-title">How are you feeling today?</h2>
+        <p>Select one mood. The prototype will show a simple supportive suggestion.</p>
+      </div>
+
+      <div class="mood-panel" role="group" aria-label="Mood selection buttons">
+        <button class="mood-button" data-mood="happy">Happy</button>
+        <button class="mood-button" data-mood="stressed">Stressed</button>
+        <button class="mood-button" data-mood="tired">Tired</button>
+        <button class="mood-button" data-mood="anxious">Anxious</button>
+      </div>
+
+      <div class="result-card" aria-live="polite">
+        <h3 id="result-title">Your suggestion will appear here</h3>
+        <p id="result-text">Choose a mood above to view a short wellbeing suggestion.</p>
+      </div>
+    </section>
+
+    <section class="section two-column" id="privacy" aria-labelledby="privacy-title">
+      <div>
+        <p class="section-label">Ethical and cybersecurity design</p>
+        <h2 id="privacy-title">Privacy-first design choices</h2>
+        <p>
+          This prototype uses a privacy-first concept. A real version should only collect necessary information,
+          explain why the data is needed and give users control over their information.
+        </p>
+      </div>
+      <ul class="feature-list">
+        <li><strong>Clear consent:</strong> users should understand what they are sharing.</li>
+        <li><strong>Minimal data:</strong> collect only what is needed for wellbeing support.</li>
+        <li><strong>Safe language:</strong> suggestions should be supportive, not judgemental.</li>
+        <li><strong>Secure access:</strong> sensitive data should be protected with safe login design.</li>
+      </ul>
+    </section>
+
+    <section class="section two-column reverse" id="accessibility" aria-labelledby="accessibility-title">
+      <div>
+        <p class="section-label">Inclusive design</p>
+        <h2 id="accessibility-title">Accessibility considerations</h2>
+        <p>
+          The interface uses short text, large buttons, clear spacing and simple navigation. These choices help make
+          the prototype easier to understand for different users.
+        </p>
+      </div>
+      <div class="accessibility-box">
+        <h3>Design checklist</h3>
+        <ul>
+          <li>Readable text size</li>
+          <li>Simple page structure</li>
+          <li>Clear button labels</li>
+          <li>Keyboard-friendly buttons</li>
+          <li>Respectful and inclusive wording</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reflection" id="reflection" aria-labelledby="reflection-title">
+      <p class="section-label">Learning reflection</p>
+      <h2 id="reflection-title">What I learned from this project</h2>
+      <p>
+        This project helped me understand that UX design is not only about making a screen look good.
+        A professional UX designer also needs to consider privacy, accessibility, ethical impact and clear communication
+        with developers. Building and documenting this prototype in GitHub helped me practise software development tools
+        and project organisation.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Created as professional learning evidence for UX/UI design development.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
